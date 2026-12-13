@@ -1,0 +1,16 @@
+Company Name: Tech Solutions
+
+Tech Solutions is an IT company established in 2020.
+
+The company provides software development,
+cloud computing, and AI solutions.
+
+The company has 150 employees.
+
+The company headquarters is located in Bangalore.
+
+The company uses Python, Java, React,
+FastAPI, LangChain, and Google Cloud.
+
+The HR department provides 20 annual leave days
+to every employee.
